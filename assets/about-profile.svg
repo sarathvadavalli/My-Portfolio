@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Professional developer portrait illustration</title>
+  <desc id="desc">A polished profile illustration for a software developer portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#164e63"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="800" rx="36" fill="url(#bg)"/>
+  <path d="M78 626c86-91 194-137 324-137 68 0 126 12 174 36v275H78V626Z" fill="#020617" opacity="0.55"/>
+  <path d="M146 800c12-164 74-247 186-247 114 0 176 83 188 247H146Z" fill="url(#shirt)"/>
+  <path d="M250 570l72 74 72-74v-91H250v91Z" fill="#9f684e"/>
+  <path d="M258 552c24 24 47 36 69 36 21 0 42-12 62-35v-42H258v41Z" fill="#7c4d3a" opacity="0.55"/>
+  <path d="M204 338c-20 0-36 19-36 43 0 25 16 45 36 45h18v-88h-18Zm234 0v88h18c20 0 36-20 36-45 0-24-16-43-36-43h-18Z" fill="#9f684e"/>
+  <path d="M211 296c0-75 48-132 113-132 66 0 113 57 113 132v116c0 73-48 132-113 132s-113-59-113-132V296Z" fill="#b7795a"/>
+  <path d="M214 312c19-14 31-36 36-65 24 25 67 41 129 48 20 3 39 2 57-2-2-83-50-139-120-139-68 0-115 54-121 136 5 9 11 16 19 22Z" fill="#111827"/>
+  <path d="M255 367c8-8 21-8 30 0" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <path d="M362 367c8-8 21-8 30 0" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <path d="M304 438c16 12 33 12 49 0" fill="none" stroke="#4a2d22" stroke-width="9" stroke-linecap="round"/>
+  <path d="M320 381l-13 47h27" fill="none" stroke="#8f5d46" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 270c15-91 74-143 154-130 68 11 108 63 111 142-30-38-78-58-144-61-50-2-90 14-121 49Z" fill="#020617"/>
+  <path d="M134 660c50-38 110-58 180-61l8 45 8-45c70 3 130 23 180 61 18 39 29 86 34 140H100c5-54 16-101 34-140Z" fill="#0f172a"/>
+  <path d="M263 594l59 50 59-50 22 34-81 84-81-84 22-34Z" fill="#e2e8f0"/>
+  <path d="M245 635l77 79 77-79" fill="none" stroke="#22d3ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 160h98v56H80zM462 160h98v56h-98zM68 248h82v22H68zM490 248h82v22h-82z" fill="#22d3ee" opacity="0.18"/>
+  <path d="M99 178h60M482 178h58M88 258h42M509 258h44" stroke="#67e8f9" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+</svg>

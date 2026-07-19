@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="bg-slate-950 text-white">
+    <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+      <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <h1 class="text-2xl font-bold text-cyan-400">MyPortfolio</h1>
+
+        <ul class="flex gap-6 text-sm md:text-base">
+          <li><a href="#hero" class="hover:text-cyan-400">Home</a></li>
+          <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+          <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+          <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="hero" class="min-h-screen flex items-center justify-center px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+            Hi, I'm <span class="text-cyan-400">Sarath Chandra</span>
+          </h1>
+
+          <p class="text-slate-300 text-lg mb-8">
+            Aspiring Full Stack Developer passionate about building modern and scalable web applications.
+          </p>
+
+          <div class="flex gap-4">
+            <a href="#projects" class="bg-cyan-400 text-black px-6 py-3 rounded-xl font-semibold">
+              View Projects
+            </a>
+
+            <a href="#contact" class="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-xl">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="assets/professional_photo.png"
+            alt="Profile"
+            class="w-72 h-72 object-cover rounded-full border-4 border-cyan-400 shadow-2xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 bg-slate-900">
+        <h2 class="text-4xl font-bold text-center mb-14 text-cyan-400">
+          About Me
+        </h2>
+      <div class="max-w-6xl mx-auto">
+        <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 items-center">
+          <div class="relative max-w-md mx-auto lg:mx-0">
+            <div class="absolute -inset-3 rounded-lg bg-cyan-400/20 blur-xl"></div>
+            <img
+              src="assets/about.jpg"
+              alt="Sarath Chandra"
+              class="relative w-full aspect-[4/5] object-cover rounded-lg border border-slate-700 shadow-2xl"
+            />
+          </div>
+
+          <div>
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+              Software Engineer
+            </h2>
+
+            <div class="space-y-5 text-slate-300 text-lg leading-8">
+              <p>
+                I am Sarath Chandra, an aspiring full stack developer with a strong
+                interest in backend development, API design, and scalable web systems.
+                I enjoy transforming practical ideas into clean, maintainable software
+                that is easy to use and built to grow.
+              </p>
+
+              <p>
+                My current toolkit includes <span class="text-white font-medium">Python</span>,
+                <span class="text-white font-medium">Django</span>,
+                <span class="text-white font-medium">FastAPI</span>,
+                <span class="text-white font-medium">SQL</span>, and
+                <span class="text-white font-medium">REST APIs</span>. I have worked on
+                projects involving image processing, OCR, authentication workflows,
+                database optimization, transactions, and Python-based automation.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4 mt-8">
+              <div class="border border-slate-800 bg-slate-950/50 rounded-lg p-5">
+                <h3 class="text-white font-semibold mb-2">Core Strengths</h3>
+                <p class="text-slate-400 leading-7">
+                  Clean backend architecture, Optimized database queries, API design, and writing readable code.
+                </p>
+              </div>
+
+              <div class="border border-slate-800 bg-slate-950/50 rounded-lg p-5">
+                <h3 class="text-white font-semibold mb-2">Currently Learning</h3>
+                <p class="text-slate-400 leading-7">
+                  Docker, CI/CD, System Design, Agentic AI and Large Language Models.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-14 text-cyan-400">
+          Projects
+        </h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="bg-slate-900 border border-slate-800 rounded-lg p-6 flex flex-col">
+            <div class="mb-6">
+              <div class="h-14 w-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center mb-5">
+                <span class="text-2xl font-bold text-cyan-400">BR</span>
+              </div>
+
+              <h3 class="text-2xl font-semibold mb-3">Bus Reservation System</h3>
+
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Python</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Django</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">MySQL</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">AWS RDS</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Vercel</span>
+              </div>
+            </div>
+
+            <ul class="list-disc pl-5 space-y-3 text-slate-400 leading-7 flex-1 marker:text-cyan-400">
+              <li>Developed an end-to-end reservation platform with authentication, profile management, bus search, booking, cancellation, and booking history.</li>
+              <li>Improved performance by eliminating N+1 query issues across key booking workflows.</li>
+              <li>Implemented seat allocation with database transactions and unique constraints to prevent duplicate bookings during concurrent requests.</li>
+              <li>Deployed the application on Vercel with MySQL hosted on AWS RDS for cloud-based access and persistent storage.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-3 mt-6 pt-6 border-t border-slate-800">
+              <a href="https://github.com/sarathvadavalli/Bus-Reservation-System" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                GitHub
+              </a>
+              <!-- <a href="https://bus-reservation-system.vercel.app/" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                Live Demo
+              </a> -->
+            </div>
+          </article>
+
+          <article class="bg-slate-900 border border-slate-800 rounded-lg p-6 flex flex-col">
+            <div class="mb-6">
+              <div class="h-14 w-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center mb-5">
+                <span class="text-2xl font-bold text-cyan-400">VO</span>
+              </div>
+
+              <h3 class="text-2xl font-semibold mb-3">VisiOCR System</h3>
+
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Python</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Django</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">MySQL</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">OpenCV</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Tesseract</span>
+              </div>
+            </div>
+
+            <ul class="list-disc pl-5 space-y-3 text-slate-400 leading-7 flex-1 marker:text-cyan-400">
+              <li>Developed an OCR-based web application to extract user information from uploaded Aadhaar and PAN card images and create visitor passes.</li>
+              <li>Handled large image uploads efficiently by processing files in chunks, reducing memory consumption and improving scalability.</li>
+              <li>Improved OCR accuracy by 90% using image preprocessing techniques such as grayscale conversion and thresholding.</li>
+              <li>Integrated QR code generation and validation for secure visitor verification.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-3 mt-6 pt-6 border-t border-slate-800">
+              <a href="https://github.com/sarathvadavalli/VisiOCR-Project" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                GitHub
+              </a>
+              <!-- <a href="https://visiocr.vercel.app/" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                Live Demo
+              </a> -->
+            </div>
+          </article>
+
+          <article class="bg-slate-900 border border-slate-800 rounded-lg p-6 flex flex-col">
+            <div class="mb-6">
+              <div class="h-14 w-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center mb-5">
+                <span class="text-2xl font-bold text-cyan-400">US</span>
+              </div>
+
+              <h3 class="text-2xl font-semibold mb-3">URL Shortener Service</h3>
+
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">Python</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">FastAPI</span>
+                <span class="text-xs text-cyan-300 bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-full">SQLAlchemy ORM</span>
+              </div>
+            </div>
+
+            <ul class="list-disc pl-5 space-y-3 text-slate-400 leading-7 flex-1 marker:text-cyan-400">
+              <li>Built a URL shortener web application with a dashboard UI showing total URLs, total clicks, and per-url analytics.</li>
+              <li>Enabled users to perform full CRUD operations for managing shortened URLs.</li>
+              <li>Generated unique short codes using Base62 encoding.</li>
+              <li>Implemented concurrent URL redirection using an asynchronous thread pool.</li>
+            </ul>
+
+            <div class="flex flex-wrap gap-3 mt-6 pt-6 border-t border-slate-800">
+              <a href="https://github.com/sarathvadavalli/URL-Shortener-FastAPI" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                GitHub
+              </a>
+              <!-- <a href="https://url-shortener-fastapi.vercel.app/" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+                Live Demo
+              </a> -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 bg-slate-900">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-12 text-cyan-400">
+          Contact Me
+        </h2>
+
+        <form id="contactForm" class="space-y-6">
+          <input type="text" placeholder="Name" class="w-full px-4 py-3 rounded-xl bg-slate-800" required />
+          <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-xl bg-slate-800" required />
+          <textarea rows="5" placeholder="Message" class="w-full px-4 py-3 rounded-xl bg-slate-800" required></textarea>
+
+          <button type="submit" class="bg-cyan-400 text-black px-6 py-3 rounded-xl font-semibold">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+    <div id="successPopup" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 px-6">
+      <div class="w-full max-w-md rounded-lg border border-slate-700 bg-slate-900 p-8 text-center shadow-2xl">
+        <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-cyan-400/10 border border-cyan-400/30">
+          <span class="text-3xl text-cyan-400">✓</span>
+        </div>
+
+        <h3 class="text-2xl font-bold mb-3">Message sent successfully</h3>
+
+        <p class="text-slate-300 mb-6">
+          Thank you! I will contact you soon.
+        </p>
+
+        <button
+          id="closePopup"
+          type="button"
+          class="bg-cyan-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-cyan-300"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+
+    <script>
+      const contactForm = document.getElementById("contactForm");
+      const successPopup = document.getElementById("successPopup");
+      const closePopup = document.getElementById("closePopup");
+
+      contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        contactForm.reset();
+        successPopup.classList.remove("hidden");
+        successPopup.classList.add("flex");
+      });
+
+      closePopup.addEventListener("click", function () {
+        successPopup.classList.add("hidden");
+        successPopup.classList.remove("flex");
+      });
+    </script>
+  </body>
+</html>
